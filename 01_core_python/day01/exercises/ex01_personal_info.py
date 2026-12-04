@@ -1,0 +1,10 @@
+name = str(input("Enter your name: "))
+age = int(input("Enter your age: "))
+major = str(input("Enter your major: "))
+daily_hours = float(input("Enter daily study hours: "))
+
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Major: {major}")
+print(f"Daily study hours: {daily_hours}")
+print(f"Age next year: {age + 1}")

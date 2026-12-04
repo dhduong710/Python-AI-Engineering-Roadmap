@@ -1,0 +1,47 @@
+=== Python ===
+Python 3.10.12
+=== Interpreter ===
+/home/duong/Python-AI-Engineering-Roadmap/.venv/bin/python
+=== Pip ===
+pip 26.3 from /home/duong/Python-AI-Engineering-Roadmap/.venv/lib/python3.10/site-packages/pip (python 3.10)
+=== Git ===
+git version 2.34.1
+=== Repository Structure ===
+01_core_python/day01
+├── examples
+│   ├── 01_hello.py
+│   ├── 02_variables.py
+│   ├── 03_arithmetic.py
+│   ├── 04_model_status.py
+│   └── __pycache__
+│       ├── 01_hello.cpython-310.pyc
+│       ├── 02_variables.cpython-310.pyc
+│       ├── 03_arithmetic.cpython-310.pyc
+│       └── 04_model_status.cpython-310.pyc
+├── exercises
+│   ├── __pycache__
+│   │   ├── ex01_personal_info.cpython-310.pyc
+│   │   ├── ex02_temperature.cpython-310.pyc
+│   │   ├── ex03_duration.cpython-310.pyc
+│   │   ├── ex04_weighted_score.cpython-310.pyc
+│   │   ├── ex05_batch_calculator.cpython-310.pyc
+│   │   └── ex06_debugging.cpython-310.pyc
+│   ├── ex01_personal_info.py
+│   ├── ex02_temperature.py
+│   ├── ex03_duration.py
+│   ├── ex04_weighted_score.py
+│   ├── ex05_batch_calculator.py
+│   └── ex06_debugging.py
+├── lab
+│   ├── __pycache__
+│   │   └── inference_benchmark.cpython-310.pyc
+│   └── inference_benchmark.py
+└── tests
+
+7 directories, 22 files
+=== Syntax Verification ===
+Listing '01_core_python/day01'...
+Listing '01_core_python/day01/examples'...
+Listing '01_core_python/day01/exercises'...
+Listing '01_core_python/day01/lab'...
+Listing '01_core_python/day01/tests'...

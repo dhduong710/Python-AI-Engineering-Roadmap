@@ -1,0 +1,90 @@
+=== TC01 ===
+Model name: Total samples: Correct predictions: Total inference time (seconds): 
+=== AI Inference Benchmark Report
+Model: model_tc01
+Total samples: 1000
+Correct predictions: 920
+Incorrect predictions: 80
+Accuracy: 92.00%
+Error rate: 8.00%
+Average latency: 50.00 ms/sample
+Throughput: 20.00 samples/s
+Accuracy passed: True
+Latency passed: True
+Throughput passed: True
+Overall passed: True
+=== TC02 ===
+Model name: Total samples: Correct predictions: Total inference time (seconds): 
+=== AI Inference Benchmark Report
+Model: model_tc02
+Total samples: 1000
+Correct predictions: 850
+Incorrect predictions: 150
+Accuracy: 85.00%
+Error rate: 15.00%
+Average latency: 50.00 ms/sample
+Throughput: 20.00 samples/s
+Accuracy passed: False
+Latency passed: True
+Throughput passed: True
+Overall passed: False
+=== TC03 ===
+Model name: Total samples: Correct predictions: Total inference time (seconds): 
+=== AI Inference Benchmark Report
+Model: model_tc03
+Total samples: 1000
+Correct predictions: 950
+Incorrect predictions: 50
+Accuracy: 95.00%
+Error rate: 5.00%
+Average latency: 100.00 ms/sample
+Throughput: 10.00 samples/s
+Accuracy passed: True
+Latency passed: False
+Throughput passed: False
+Overall passed: False
+=== TC04 ===
+Model name: Total samples: Correct predictions: Total inference time (seconds): 
+=== AI Inference Benchmark Report
+Model: model_tc04
+Total samples: 1000
+Correct predictions: 900
+Incorrect predictions: 100
+Accuracy: 90.00%
+Error rate: 10.00%
+Average latency: 60.00 ms/sample
+Throughput: 16.67 samples/s
+Accuracy passed: True
+Latency passed: True
+Throughput passed: True
+Overall passed: True
+=== TC05 ===
+Model name: Total samples: Correct predictions: Total inference time (seconds): 
+=== AI Inference Benchmark Report
+Model: model_tc05
+Total samples: 100
+Correct predictions: 100
+Incorrect predictions: 0
+Accuracy: 100.00%
+Error rate: 0.00%
+Average latency: 20.00 ms/sample
+Throughput: 50.00 samples/s
+Accuracy passed: True
+Latency passed: True
+Throughput passed: True
+Overall passed: True
+=== TC06 ===
+Model name: Total samples: Correct predictions: Total inference time (seconds): 
+=== AI Inference Benchmark Report
+Model: model_tc06
+Total samples: 100
+Correct predictions: 0
+Incorrect predictions: 100
+Accuracy: 0.00%
+Error rate: 100.00%
+Average latency: 20.00 ms/sample
+Throughput: 50.00 samples/s
+Accuracy passed: False
+Latency passed: True
+Throughput passed: True
+Overall passed: False
